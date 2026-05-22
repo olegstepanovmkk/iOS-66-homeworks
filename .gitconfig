@@ -1,0 +1,16 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = "Oleg "
+	email = voisemail@mail.ru
+[core]
+	safecrlf = warn
+	autocrlf = input
+	quotepath = off
+[init]
+	defaultBranch = main
+[http]
+	postBuffer = 524288000
